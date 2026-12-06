@@ -1015,7 +1015,7 @@
     "Image": "Hsin.png",
     "Rarity": 5,
     "Element": "Electro",
-    "Class": "None",
+    "Class": "Rectifier",
     "Region": [
       "Huanglong"
     ],
@@ -1032,7 +1032,7 @@
     "Image": "Suoming.png",
     "Rarity": 5,
     "Element": "Electro",
-    "Class": "None",
+    "Class": "Sword",
     "Region": [
       "Huanglong"
     ],
