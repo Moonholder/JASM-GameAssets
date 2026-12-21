@@ -1465,5 +1465,35 @@
     ],
     "InternalName": "Lindverne",
     "DisplayName": "Lindverne Sunbringer"
+  },
+  {
+    "Keys": [
+      "Cecilia",
+      "Lorei"
+    ],
+    "ReleaseDate": "2026-12-21T00:00:00",
+    "Image": "Cecilia.png",
+    "Rarity": 5,
+    "Element": "Wind",
+    "Class": "Support",
+    "ModFilesName": "Cecilia",
+    "InGameSkins": [],
+    "InternalName": "Cecilia",
+    "DisplayName": "Cecilia Lorei"
+  },
+  {
+    "Keys": [
+      "Hugie",
+      "Hermond"
+    ],
+    "ReleaseDate": "2026-12-21T00:00:00",
+    "Image": "Hugie.png",
+    "Rarity": 5,
+    "Element": "Ice",
+    "Class": "Rupture",
+    "ModFilesName": "Hugie",
+    "InGameSkins": [],
+    "InternalName": "Hugie",
+    "DisplayName": "Hugie Hermond"
   }
 ]

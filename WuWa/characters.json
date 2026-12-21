@@ -1054,5 +1054,104 @@
     "InGameSkins": [],
     "InternalName": "Lily",
     "DisplayName": "Lily"
+  },
+  {
+    "Keys": [
+      "Anna"
+    ],
+    "ReleaseDate": "2026-12-21T00:00:00",
+    "Image": "Anna.png",
+    "Rarity": 5,
+    "Element": "Fusion",
+    "Class": "Rectifier",
+    "ModFilesName": "Anna",
+    "InGameSkins": [],
+    "InternalName": "Anna",
+    "DisplayName": "Anna"
+  },
+  {
+    "Keys": [
+      "Lucielle"
+    ],
+    "ReleaseDate": "2026-12-21T00:00:00",
+    "Image": "Lucielle.png",
+    "Rarity": 5,
+    "Element": "Spectro",
+    "Class": "Pistols",
+    "ModFilesName": "Lucielle",
+    "InGameSkins": [],
+    "InternalName": "Lucielle",
+    "DisplayName": "Lucielle"
+  },
+  {
+    "Keys": [
+      "April"
+    ],
+    "ReleaseDate": "2027-01-21T00:00:00",
+    "Image": "April.png",
+    "Rarity": 5,
+    "Element": "",
+    "Class": "",
+    "ModFilesName": "April",
+    "InGameSkins": [],
+    "InternalName": "April",
+    "DisplayName": "April"
+  },
+  {
+    "Keys": [
+      "Cairn"
+    ],
+    "ReleaseDate": "2027-01-21T00:00:00",
+    "Image": "Cairn.png",
+    "Rarity": 5,
+    "Element": "",
+    "Class": "",
+    "ModFilesName": "Cairn",
+    "InGameSkins": [],
+    "InternalName": "Cairn",
+    "DisplayName": "Cairn"
+  },
+  {
+    "Keys": [
+      "Gordia"
+    ],
+    "ReleaseDate": "2027-01-21T00:00:00",
+    "Image": "Gordia.png",
+    "Rarity": 5,
+    "Element": "",
+    "Class": "",
+    "ModFilesName": "Gordia",
+    "InGameSkins": [],
+    "InternalName": "Gordia",
+    "DisplayName": "Gordia"
+  },
+  {
+    "Keys": [
+      "IYA",
+      "I.YA"
+    ],
+    "ReleaseDate": "2027-01-21T00:00:00",
+    "Image": "IYA.png",
+    "Rarity": 5,
+    "Element": "",
+    "Class": "",
+    "ModFilesName": "IYA",
+    "InGameSkins": [],
+    "InternalName": "IYA",
+    "DisplayName": "I.YA"
+  },
+  {
+    "Keys": [
+      "Simulsys"
+    ],
+    "ReleaseDate": "2027-01-21T00:00:00",
+    "Image": "Simulsys.png",
+    "Rarity": 5,
+    "Element": "",
+    "Class": "",
+    "ModFilesName": "Simulsys",
+    "InGameSkins": [],
+    "InternalName": "Simulsys",
+    "DisplayName": "Simulsys"
   }
 ]
